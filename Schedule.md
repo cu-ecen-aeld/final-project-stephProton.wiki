@@ -1,8 +1,10 @@
 ### Project Backlog
 ***
-body
+TODO
 
 ### Status Icon
+***
+
 Please use these status icons for the status column:
 
 ❌ Not started (Issue should include DoD)
